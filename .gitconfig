@@ -1,0 +1,6 @@
+[user]
+	name = Remy Katz
+	email = remyk56@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
